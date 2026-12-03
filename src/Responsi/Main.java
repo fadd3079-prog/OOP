@@ -30,5 +30,6 @@ public class Main{
         lambo.gasPol();
         lambo.gasPol();
         lambo.gasPol();
+        lambo.gasPol();
     }
 }
